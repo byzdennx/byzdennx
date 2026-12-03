@@ -50,14 +50,6 @@ Motto: "If it works, don't touch it. If it breaks, fix it with style."
 
 ---
 
-## 🏆 **TROPHY CASE (MASIH DIISI)**
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=byzdennx&theme=radical&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" />
-</p>
-
----
-
 ## 🔥 **CURRENT MISSION**
 
 ```javascript
@@ -179,8 +171,3 @@ Other        10 mins         ░░░░░░░░░░░░░░░░░
   <br>
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWQ2d2Z3N2htc3BpY3Z1bXJsc3F4dGZ0eW1kZmZ6aGpyaGZ6cWw0bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7aTskHEUdgCQAXde/giphy.gif" width="200" />
 </p>
-```
-
-**SELAMAT!** Sekarang akun **@byzdennx** siap jadi yang paling *gacor*, *gokil*, dan *legendaris* di GitHub! 🔥🚀💯
-
-Jangan lupa **follow** dan **star** repo orang lain juga ya, biar mutualan! 😉
